@@ -35,6 +35,7 @@ Across both, my focus is model development, numerical simulation, and **verifica
 ### Find me
 
 [![Email](https://img.shields.io/badge/giovanni.zullo@polimi.it-EA4335?style=flat&logo=maildotru&logoColor=white)](mailto:giovanni.zullo@polimi.it)
+[![Curriculum Vitae](https://img.shields.io/badge/Curriculum_Vitae-1366C6?style=flat&logo=readthedocs&logoColor=white)](https://giozu.github.io/cv/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9139-2454)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ORUeAQ4AAAAJ)
 [![Scopus](https://img.shields.io/badge/Scopus-E9711C?style=flat&logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57343516300)
